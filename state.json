@@ -7,13 +7,13 @@
  "https://oupi.eu/fr/display-one-piece/7369-display-op-17-boite-de-booster-anglais-one-piece-card-game.html": {
   "errors": 0,
   "error_alerted": false,
-  "status": "OUT_OF_STOCK",
-  "last_alert": 1793516414.726545
+  "status": "BUYABLE",
+  "last_alert": 1798915459.9753838
  },
  "https://oupi.eu/fr/case-scelle-de-display/7370-case-scellee-de-12-display-op-17-anglais-one-piece-card-game.html": {
   "errors": 0,
   "error_alerted": false,
   "status": "BUYABLE",
-  "last_alert": 1798893630.6068347
+  "last_alert": 1798915459.9753838
  }
 }
